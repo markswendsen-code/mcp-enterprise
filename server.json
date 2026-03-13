@@ -1,0 +1,20 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schema/server.json",
+  "schemaVersion": "2025-12-11",
+  "id": "io.github.markswendsen-code/mcp-enterprise",
+  "mcpName": "io.github.markswendsen-code/mcp-enterprise",
+  "name": "Enterprise Rent-A-Car MCP",
+  "description": "MCP server for Enterprise Rent-A-Car — search vehicles, manage reservations, check Enterprise Plus loyalty points and account status via browser automation.",
+  "version": "1.0.0",
+  "package": {
+    "name": "@striderlabs/mcp-enterprise",
+    "registry": "npm"
+  },
+  "transports": [
+    {
+      "type": "stdio",
+      "command": "node",
+      "args": ["dist/index.js"]
+    }
+  ]
+}
