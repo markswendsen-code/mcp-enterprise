@@ -1,6 +1,6 @@
 {
   "name": "@striderlabs/mcp-enterprise",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Model Context Protocol connector for Enterprise Rent-A-Car",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -23,7 +23,17 @@
     "typescript": "^5.0.0",
     "ts-node": "^10.9.0"
   },
-  "files": ["dist/", "README.md", "server.json"],
-  "keywords": ["mcp", "enterprise", "car-rental", "model-context-protocol", "enterprise-rent-a-car"],
+  "files": [
+    "dist/",
+    "README.md",
+    "server.json"
+  ],
+  "keywords": [
+    "mcp",
+    "enterprise",
+    "car-rental",
+    "model-context-protocol",
+    "enterprise-rent-a-car"
+  ],
   "license": "MIT"
 }
